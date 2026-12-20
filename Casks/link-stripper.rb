@@ -1,6 +1,6 @@
 cask "link-stripper" do
-  version "1.1"
-  sha256 "899db9bf55ce566bc78509694bad696ed259f6e0bda08c455a745a9187d5667e"
+  version "1.2"
+  sha256 "646a2637273363cace616871ab580e18b650ad203739a75770df92d2d82c98e2"
 
   url "https://github.com/silkyapps/link-stripper/releases/download/v#{version}/LinkStripper-#{version}.zip"
   name "Link Stripper"
